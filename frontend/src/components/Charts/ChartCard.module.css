@@ -1,0 +1,42 @@
+﻿/* ============================================
+   CHART CARD - DATA VISUALIZATION COMPONENT
+   ============================================ */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(67, 1, 84, 0.06);
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 28px rgba(67, 1, 84, 0.1);
+  transform: translateY(-2px);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-family: 'Fira Code', monospace;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #440154;
+}
+
+.text {
+  margin: 0 0 20px;
+  color: #64748B;
+  font-size: 0.9rem;
+}
+
+/* Chart Customization */
+.card :global(.recharts-cartesian-grid-horizontal line),
+.card :global(.recharts-cartesian-grid-vertical line) {
+  stroke: #F1F5F9;
+}
+
+.card :global(.recharts-tooltip-wrapper) {
+  outline: none;
+}
+

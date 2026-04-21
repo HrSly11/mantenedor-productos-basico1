@@ -1,0 +1,107 @@
+﻿/* ============================================
+   REORDER TABLE - ALERT TABLE COMPONENT
+   ============================================ */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #FEE2E2;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(239, 68, 68, 0.08);
+}
+
+.header {
+  padding: 22px 24px;
+  background: linear-gradient(135deg, #FEE2E2 0%, #FFF7F7 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #FECACA;
+}
+
+.title {
+  margin: 0;
+  font-family: 'Fira Code', monospace;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #991B1B;
+}
+
+.text {
+  margin: 6px 0 0;
+  color: #B91C1C;
+  font-size: 0.9rem;
+}
+
+.badge {
+  background: #EF4444;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'Fira Code', monospace;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.table th {
+  background: #FFF7F7;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #991B1B;
+  border-bottom: 1px solid #FECACA;
+}
+
+.table td {
+  border-bottom: 1px solid #FEF2F2;
+}
+
+.table tr {
+  transition: background 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background: #FEF2F2;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.empty {
+  text-align: center;
+  color: #64748B;
+  padding: 40px;
+  font-style: italic;
+}
+
+/* Stock Status Indicators */
+.stockLow {
+  color: #DC2626;
+  font-weight: 600;
+  font-family: 'Fira Code', monospace;
+}
+
+.stockOk {
+  color: #059669;
+}
+

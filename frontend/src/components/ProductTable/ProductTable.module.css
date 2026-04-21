@@ -1,0 +1,146 @@
+﻿/* ============================================
+   PRODUCT TABLE - DATA TABLE COMPONENT
+   ============================================ */
+
+.wrapper {
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid #E2E8F0;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 980px;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.table th {
+  background: #F8FAFC;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.table th:last-child {
+  text-align: center;
+}
+
+.sortButton {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Fira Sans', sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: color 0.2s ease;
+}
+
+.sortButton:hover {
+  color: #440154;
+}
+
+.row {
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.row:hover {
+  background: #F8FAFF;
+}
+
+.row td {
+  color: #334155;
+}
+
+.row td:first-child {
+  font-family: 'Fira Code', monospace;
+  font-weight: 500;
+  color: #440154;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.editButton,
+.deleteButton {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.editButton {
+  background: #DBEAFE;
+  color: #1D4ED8;
+}
+
+.editButton:hover {
+  background: #BFDBFE;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.25);
+}
+
+.deleteButton {
+  background: #FEE2E2;
+  color: #DC2626;
+}
+
+.deleteButton:hover {
+  background: #FECACA;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.25);
+}
+
+.empty {
+  text-align: center;
+  color: #64748B;
+  padding: 40px;
+  font-style: italic;
+}
+
+/* Currency Formatting */
+.currency {
+  font-family: 'Fira Code', monospace;
+  font-weight: 500;
+}
+
+/* Stock Indicators */
+.stockWarning {
+  color: #D97706;
+  font-weight: 600;
+}
+
+.stockCritical {
+  color: #DC2626;
+  font-weight: 600;
+}
+
+.stockOk {
+  color: #059669;
+}
+

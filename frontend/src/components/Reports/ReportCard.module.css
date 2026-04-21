@@ -1,0 +1,108 @@
+﻿/* ============================================
+   REPORT CARD - REPORT GENERATION COMPONENT
+   ============================================ */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 4px 16px rgba(67, 1, 84, 0.06);
+  transition: all 0.25s ease;
+  min-height: 280px;
+}
+
+.card:hover {
+  box-shadow: 0 8px 28px rgba(67, 1, 84, 0.1);
+  transform: translateY(-2px);
+}
+
+.blue {
+  border-top: 4px solid #440154;
+}
+
+.green {
+  border-top: 4px solid #21918C;
+}
+
+.title {
+  margin: 0;
+  font-family: 'Fira Code', monospace;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #440154;
+}
+
+.description {
+  margin: 0;
+  color: #64748B;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #334155;
+  flex: 1;
+}
+
+.body label span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+.body select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.body select:hover {
+  border-color: #CBD5E1;
+}
+
+.body select:focus {
+  outline: none;
+  border-color: #440154;
+  box-shadow: 0 0 0 3px rgba(67, 1, 84, 0.08);
+}
+
+.button {
+  margin-top: auto;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #440154 0%, #21918C 100%);
+  color: #ffffff;
+  padding: 14px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(67, 1, 84, 0.25);
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(67, 1, 84, 0.35);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+  transform: none;
+}
+

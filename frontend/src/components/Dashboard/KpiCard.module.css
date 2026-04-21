@@ -1,0 +1,151 @@
+﻿/* ============================================
+   KPI CARD - MODERN DASHBOARD METRICS
+   ============================================ */
+
+.card {
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 130px;
+  box-shadow: 0 4px 16px rgba(67, 1, 84, 0.06);
+  border: 1px solid #F1F5F9;
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(67, 1, 84, 0.12);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.label {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #64748B;
+  font-weight: 600;
+  font-family: 'Fira Sans', sans-serif;
+}
+
+.value {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #0F172A;
+  font-family: 'Fira Code', monospace;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.helper {
+  color: #475569;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid #F1F5F9;
+}
+
+/* Tone Variants with Gradients */
+.blue {
+  border-left: 4px solid #3B82F6;
+}
+
+.blue::before {
+  background: linear-gradient(90deg, #3B82F6, #60A5FA);
+}
+
+.blue .value {
+  color: #1D4ED8;
+}
+
+.green {
+  border-left: 4px solid #10B981;
+}
+
+.green::before {
+  background: linear-gradient(90deg, #10B981, #34D399);
+}
+
+.green .value {
+  color: #059669;
+}
+
+.red {
+  border-left: 4px solid #EF4444;
+}
+
+.red::before {
+  background: linear-gradient(90deg, #EF4444, #F87171);
+}
+
+.red .value {
+  color: #DC2626;
+}
+
+.purple {
+  border-left: 4px solid #440154;
+}
+
+.purple::before {
+  background: linear-gradient(90deg, #440154, #21918C);
+}
+
+.purple .value {
+  color: #440154;
+}
+
+/* Icon Badge (optional enhancement) */
+.iconWrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  transition: transform 0.25s ease;
+}
+
+.card:hover .iconWrapper {
+  transform: scale(1.1);
+}
+
+.blue .iconWrapper {
+  background: #DBEAFE;
+  color: #3B82F6;
+}
+
+.green .iconWrapper {
+  background: #D1FAE5;
+  color: #10B981;
+}
+
+.red .iconWrapper {
+  background: #FEE2E2;
+  color: #EF4444;
+}
+
+.purple .iconWrapper {
+  background: rgba(67, 1, 84, 0.1);
+  color: #440154;
+}
+
